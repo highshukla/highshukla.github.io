@@ -20,9 +20,6 @@
         <span class="monogram" aria-hidden="true">HS</span>
         <span class="wordmark-copy"><strong>Himanshu Shukla</strong><small>Mathematics</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span>
-      </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#research">Research</a>
@@ -48,36 +45,11 @@
           </div>
         </div>
 
-        <div class="hero-visual" aria-label="Portrait of Himanshu Shukla beside an illustration of an elliptic curve">
-          <div class="visual-frame">
-            <div class="curve-art" aria-hidden="true">
-              <span class="art-label art-label-top">E / ℚ</span>
-              <svg viewBox="0 0 540 520" role="img" aria-label="A mathematical curve drawn across coordinate axes">
-                <defs>
-                  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-                    <path d="M 42 0 L 0 0 0 42" fill="none" stroke="#cfd5c8" stroke-width="1" opacity=".55" />
-                  </pattern>
-                </defs>
-                <rect width="540" height="520" fill="url(#grid)" />
-                <path d="M 74 260 H 484 M 278 42 V 466" fill="none" stroke="#6c7f6d" stroke-width="1.5" opacity=".62" />
-                <path d="M 125 410 C 155 344 198 263 263 246 C 329 228 374 281 421 365" fill="none" stroke="#bd654a" stroke-width="4" stroke-linecap="round" />
-                <path d="M 125 111 C 155 177 198 258 263 275 C 329 293 374 240 421 156" fill="none" stroke="#bd654a" stroke-width="4" stroke-linecap="round" />
-                <circle cx="263" cy="260" r="7" fill="#bd654a" />
-                <circle cx="421" cy="260" r="5" fill="#34483e" />
-                <path d="M 263 260 L 421 260" stroke="#34483e" stroke-width="1.2" stroke-dasharray="5 7" opacity=".7" />
-                <text x="286" y="246" fill="#58695a" font-family="Georgia,serif" font-size="16" font-style="italic">P</text>
-                <text x="431" y="282" fill="#58695a" font-family="Georgia,serif" font-size="15" font-style="italic">x</text>
-                <text x="291" y="62" fill="#58695a" font-family="Georgia,serif" font-size="15" font-style="italic">y</text>
-              </svg>
-              <span class="art-label art-label-bottom">y² = x³ + ax + b</span>
-            </div>
-            <figure class="portrait">
-              <img src="https://www.mathe2.uni-bayreuth.de/hishukla/hs1.jpg" alt="Himanshu Shukla" fetchpriority="high">
-              <figcaption><span class="portrait-mark" aria-hidden="true"></span>Arithmetic geometry &amp; number theory</figcaption>
-            </figure>
-            <span class="visual-index" aria-hidden="true">01 — 04</span>
-          </div>
-          <div class="visual-note"><span class="note-rule" aria-hidden="true"></span><span>Curves, computation,<br>and arithmetic structure.</span></div>
+        <div class="hero-visual">
+          <figure class="portrait">
+            <img src="https://www.mathe2.uni-bayreuth.de/hishukla/hs1.jpg" alt="Himanshu Shukla" fetchpriority="high">
+            <figcaption>Mathematical Institute, Universität Bayreuth</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -198,20 +170,5 @@
     <footer class="site-footer">
       <div class="page-wrap footer-inner"><a class="footer-name" href="#top">Himanshu Shukla <span>·</span> <span lang="hi">हिमांशु शुक्ल</span></a><span>Mathematical Institute · Universität Bayreuth</span><a href="#top" class="back-top">Back to top ↑</a></div>
     </footer>
-    <script>
-      const menuButton = document.querySelector('.menu-toggle');
-      const navigation = document.querySelector('.site-nav');
-      menuButton.addEventListener('click', () => {
-        const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
-        menuButton.setAttribute('aria-expanded', String(!isOpen));
-        navigation.classList.toggle('is-open', !isOpen);
-      });
-      navigation.addEventListener('click', (event) => {
-        if (event.target.closest('a')) {
-          menuButton.setAttribute('aria-expanded', 'false');
-          navigation.classList.remove('is-open');
-        }
-      });
-    </script>
   </body>
 </html>

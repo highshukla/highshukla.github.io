@@ -17,7 +17,7 @@ body {
 }
 a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
 a:hover { color: #093761; }
-.page-wrap { width: min(900px, calc(100% - 40px)); margin-inline: auto; }
+.page-wrap { width: min(1040px, calc(100% - 40px)); margin-inline: auto; }
 .skip-link { position: absolute; top: -50px; left: 10px; padding: 8px 12px; background: #fff; }
 .skip-link:focus { top: 10px; z-index: 5; }
 
@@ -26,7 +26,7 @@ a:hover { color: #093761; }
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  width: min(900px, calc(100% - 40px));
+  width: min(1040px, calc(100% - 40px));
   min-height: 68px;
   margin: 0 auto;
   border-bottom: 1px solid var(--line);

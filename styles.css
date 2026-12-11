@@ -188,6 +188,9 @@ a:hover { color: #093761; }
 .thesis-line { margin: 15px 0 0; padding: 10px 0; border-top: 1px solid var(--line); font-size: calc(13px + 2pt); }
 .preparation-list { margin: 0; padding-left: 22px; }
 .preparation-list li { margin: 0 0 9px; padding-left: 3px; font-size: calc(14px + 2pt); }
+.preparation-description { margin-top: 3px; font-size: calc(12px + 2pt); }
+.preparation-description summary { width: fit-content; color: var(--link); cursor: pointer; font-size: calc(12px + 2pt); text-decoration: underline; text-underline-offset: 2px; }
+.preparation-description p { margin: 4px 0 0; color: #555; font-size: calc(12px + 2pt); line-height: 1.6; }
 .standalone-course-list { margin: 0; padding: 0; list-style: none; }
 .course-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .course-row .course-term { color: var(--muted); font-size: calc(13px + 2pt); }

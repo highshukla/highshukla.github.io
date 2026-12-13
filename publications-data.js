@@ -12,7 +12,7 @@
       title: "Approximate Polynomial Satisfiability and Integral Closure Membership in the Counting Hierarchy",
       titleLink: "https://arxiv.org/abs/2610.42138",
       authors: "With Sanyam Agarwal, Archit Hari, and Anurag Pandey.",
-      citation: "Preprint, 2026; submitted to STOC.",
+      citation: "Preprint, 2026; submitted to STOC 2027.",
       links: [{ label: "arXiv:2610.42138 ↗", href: "https://arxiv.org/abs/2610.42138" }],
     },
     {

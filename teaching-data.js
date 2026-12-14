@@ -38,19 +38,19 @@
         details: "Teaching assistant with Christian Gleissner",
       },
       {
-        term: "WS 2024/25",
+        term: "Winter semester 2024/25",
         title: "Einführung in die Zahlentheorie und Algebraische Strukturen",
         institution: "Universität Bayreuth",
         details: "Teaching assistant with Christian Gleissner",
       },
       {
-        term: "WS 2021/22",
+        term: "Winter semester 2021/22",
         title: "Einführung in die Theorie der Modulformen und Modulkurven",
         institution: "Universität Bayreuth",
         details: "Teaching assistant with Timo Keller",
       },
       {
-        term: "WS 2019/20",
+        term: "Winter semester 2019/20",
         title: "Introduction to Complexity Theory",
         institution: "Universität des Saarlandes",
         details: "Teaching assistant with Markus Blaeser",
